@@ -7,6 +7,7 @@
 ## Repository Index
 
 | Repository | Description | Tech Stack | Status |
+| portfolio | Personal portfolio website | HTML, CSS | Active |
 |------------|-------------|------------|--------|
 | [cse103-lab-LAB3](https://github.com/srivastavaharshit016-commits/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
 | [developer-portfolio](https://github.com/srivastavaharshit016-commits/developer-portfolio) | My portfolio index | Markdown | Active |
