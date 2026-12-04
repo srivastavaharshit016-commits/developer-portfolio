@@ -30,4 +30,4 @@ My goal is to improve my programming, development and problem-solving skills thr
 
 Currently learning Python, Linux, Git and GitHub.
 
-| portfolio | Personal portfolio website | HTML, CSS | Active |
+
